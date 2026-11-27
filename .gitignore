@@ -1,0 +1,25 @@
+# Build output
+out/
+bin/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# Secrets – never commit API keys
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build file list for command-line compile
+sources.txt
+
+# STS/Eclipse workspace folder (should never be inside a project)
+.metadata/
